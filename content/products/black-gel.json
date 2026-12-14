@@ -1,0 +1,27 @@
+{
+  "name": "Black Gel",
+  "aliases": [
+    "BLACK GEL",
+    "BlackGel"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Root & soil support",
+  "tone": "stone",
+  "tagline": "Supports root growth and micronutrient uptake.",
+  "description": "Black Gel is a root-development and soil-conditioning formulation. The catalogue lists it for seed treatment, foliar spray, drip and sprinkler irrigation.",
+  "cropKeys": [
+    "all-crops"
+  ],
+  "crops": "All crops, as listed in the catalogue",
+  "composition": "Rooting hormones, humic acid, seaweed and fulvic acid.",
+  "benefits": [
+    "Supports root development and micronutrient uptake.",
+    "Supports germination and early maturity."
+  ],
+  "method": "Seed treatment, foliar spray, drip irrigation or sprinkler irrigation.",
+  "dosage": "Seed treatment: 2 mL per kg of seed in sufficient water. Foliar spray: 1 mL per litre of water. Drip or sprinkler irrigation: 500 mL per acre in sufficient water.",
+  "sizes": "500 mL and 1 L",
+  "cataloguePage": 7,
+  "photo": "/assets/product-photos/black-gel.webp",
+  "showInCropSolutions": true
+}

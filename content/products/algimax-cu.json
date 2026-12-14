@@ -1,0 +1,35 @@
+{
+  "name": "ALGI MAX Cu",
+  "aliases": [
+    "Algimax CU"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Plant nutrient formulation",
+  "tone": "peach",
+  "tagline": "Plant nutrition for foliar application or soil drench.",
+  "description": "ALGI MAX Cu is an inorganic plant-nutrient formulation. The catalogue lists foliar and soil-drench uses and gives directions for individual crops.",
+  "cropKeys": [
+    "grapes",
+    "citrus",
+    "coconut",
+    "tomato",
+    "potato",
+    "cotton",
+    "soybean",
+    "arecanut",
+    "fruits",
+    "vegetables"
+  ],
+  "crops": "Grapes, citrus, coconut, tomato, potato, cotton, soybean, arecanut, fruits and vegetables",
+  "composition": "Inorganic source of plant nutrients, as described in the catalogue.",
+  "benefits": [
+    "The catalogue describes systemic action for disease suppression.",
+    "Listed for foliar application and soil drench."
+  ],
+  "method": "Foliar application or soil drench where directed on the product label.",
+  "dosage": "Grapes: 1–2 mL per litre after pruning, once buds have sprouted. Citrus: 1–2 mL per plant before or after the monsoon. Coconut: 3 mL per litre before or after the monsoon. Tomato, potato, cotton and soybean: 2 mL per litre under high-humidity and low-temperature conditions.",
+  "sizes": "500 mL and 1 L",
+  "cataloguePage": 6,
+  "photo": "/assets/product-photos/algimax-cu.webp",
+  "showInCropSolutions": true
+}

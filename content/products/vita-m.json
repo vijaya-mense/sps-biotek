@@ -1,0 +1,30 @@
+{
+  "name": "VITA-M",
+  "aliases": [
+    "VITA M"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Drip & foliar application",
+  "tone": "green",
+  "tagline": "Supports leaf development and sugar recovery.",
+  "description": "VITA-M is listed for sugarcane, pomegranate, grapes and vegetables.",
+  "cropKeys": [
+    "sugarcane",
+    "pomegranate",
+    "grapes",
+    "vegetables"
+  ],
+  "crops": "Sugarcane, pomegranate, grapes and vegetables",
+  "benefits": [
+    "Supports leaf size and length.",
+    "Supports photosynthesis and cell division.",
+    "Supports sugar recovery, fruit quality and productivity."
+  ],
+  "method": "Foliar spray or drip application.",
+  "dosage": "Foliar spray: 1–2 mL per litre of water.",
+  "notes": "The catalogue lists drip application, but the printed drip rate is unclear. Confirm the rate on the product label before application.",
+  "sizes": "500 mL and 1 L",
+  "cataloguePage": 10,
+  "photo": "/assets/product-photos/vita-m.webp",
+  "showInCropSolutions": true
+}

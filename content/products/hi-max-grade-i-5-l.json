@@ -1,0 +1,27 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "type": "Liquid micronutrient mixture",
+  "tone": "green",
+  "tagline": "Liquid micronutrients for plant growth and chlorophyll formation.",
+  "benefits": [
+    "Supports growth hormone and chlorophyll formation.",
+    "Supports plant respiration and metabolic activity.",
+    "Promotes dark green, succulent growth and supports crop production and quality."
+  ],
+  "symptoms": "The catalogue prints animal-health terms under deficiency symptoms for HI MAX. The entry gives no usable crop deficiency symptoms.",
+  "dosage": "The English catalogue entry states 500 ml in 200 litres of water. The adjacent Marathi text gives a rate in grams per litre. Confirm the liquid rate on the product label.",
+  "name": "HI MAX Grade-I (1) · 5 L",
+  "description": "The catalogue presents this 5 L pack separately as a Karnataka Grade No. I (1) micronutrient mixture fertilizer.",
+  "composition": "Micronutrient mixture fertilizer as per Karnataka Grade No. I (1). Individual nutrient percentages are not listed.",
+  "sizes": "5 L",
+  "notes": "This entry specifically identifies the Grade-I (1) 5 L pack. Store in a cool, dry place.",
+  "cataloguePage": 11,
+  "photo": "/assets/product-photos/hi-max-grade-i-5-l.webp",
+  "showInCropSolutions": true
+}

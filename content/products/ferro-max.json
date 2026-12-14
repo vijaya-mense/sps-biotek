@@ -1,0 +1,26 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "FERRO MAX",
+  "type": "EDTA iron micronutrient",
+  "tone": "green",
+  "tagline": "Iron nutrition for plant respiration and photosynthesis.",
+  "description": "FERRO MAX supplies water-soluble iron for crops, fruits and flowers.",
+  "composition": "Ferrous iron 12%, 100% water-soluble. The pack specifies 12% iron by weight as Fe-EDTA.",
+  "benefits": [
+    "Supplies iron for plant respiration and photosynthesis.",
+    "Supports protein formation and enzyme functions."
+  ],
+  "symptoms": "Stunted growth, reduced yield and quality, interveinal chlorosis with green veins in young leaves, and yellowing of leaves later in the season.",
+  "cataloguePage": 8,
+  "photo": "/assets/product-photos/ferro-max.webp",
+  "showInCropSolutions": true
+}

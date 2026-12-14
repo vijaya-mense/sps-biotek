@@ -1,0 +1,26 @@
+{
+  "name": "Hi-Sugar",
+  "aliases": [
+    "Hi-Sugar Special"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Sugarcane growth support",
+  "tone": "green",
+  "tagline": "Supports sugarcane growth and sugar recovery.",
+  "description": "Hi-Sugar Special is intended for sugarcane. The catalogue describes its role in leaf development, crop strength and sugar recovery.",
+  "cropKeys": [
+    "sugarcane"
+  ],
+  "crops": "Sugarcane",
+  "benefits": [
+    "Supports leaf width, cell division and photosynthesis.",
+    "Supports plant strength, growth and yield quality.",
+    "Supports sugar content and sugar recovery."
+  ],
+  "method": "Foliar spray or drip application.",
+  "dosage": "Foliar spray: 1–2 mL per litre of water. Drip: 5 L per acre, as stated in the Marathi catalogue directions.",
+  "sizes": "100 mL, 250 mL, 500 mL and 1 L",
+  "cataloguePage": 6,
+  "photo": "/assets/product-photos/hi-sugar.webp",
+  "showInCropSolutions": true
+}

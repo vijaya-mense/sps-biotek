@@ -1,0 +1,28 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "HI MAX Grade-I (1) · 500 g",
+  "type": "Micronutrient mixture",
+  "tone": "gold",
+  "tagline": "Micronutrient mixture for foliar nutrition.",
+  "description": "The 500 g HI MAX entry is a micronutrient mixture for crops, fruits and flowers.",
+  "composition": "The pack describes a mixed micronutrient fertilizer. Individual nutrient percentages are not listed.",
+  "benefits": [
+    "Supports growth hormone and chlorophyll formation.",
+    "Supports plant respiration and metabolic activity.",
+    "Promotes dark green, succulent growth and supports crop production and quality."
+  ],
+  "symptoms": "The catalogue prints animal-health terms under deficiency symptoms for HI MAX. The entry gives no usable crop deficiency symptoms.",
+  "notes": "The catalogue heading identifies this pack as Grade-I (1). The packaging image on the same page reads Grade-II (1) and Karnataka Grade No. II. Confirm the grade on the physical pack before purchase or use.",
+  "cataloguePage": 5,
+  "photo": "/assets/product-photos/hi-max-grade-i-500-g.webp",
+  "showInCropSolutions": true
+}

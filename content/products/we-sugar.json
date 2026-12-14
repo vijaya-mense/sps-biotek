@@ -1,0 +1,23 @@
+{
+  "name": "We SugaR",
+  "category": "Other agricultural products",
+  "type": "Organic liquid potash fertilizer",
+  "tone": "rose",
+  "tagline": "Potassium nutrition for fruit development.",
+  "description": "We SugaR is an organic liquid fertilizer that supplies potassium for plant growth. The catalogue highlights its use to support berry size, fruit weight and sweetness.",
+  "cropKeys": [
+    "all-crops",
+    "fruits"
+  ],
+  "crops": "All plant types. The catalogue highlights fruit and berry development.",
+  "composition": "Liquid potash fertilizer.",
+  "benefits": [
+    "Provides potassium to support plant growth.",
+    "Supports berry size and fruit weight.",
+    "Supports fruit sweetness."
+  ],
+  "sizes": "5 L",
+  "cataloguePage": 9,
+  "photo": "/assets/product-photos/we-sugar.webp",
+  "showInCropSolutions": true
+}

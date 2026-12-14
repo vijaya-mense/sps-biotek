@@ -1,0 +1,23 @@
+{
+  "name": "JD+",
+  "aliases": [
+    "JD Plus"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Flowering & fruit set",
+  "tone": "rose",
+  "tagline": "Supports flowering and fruit set.",
+  "description": "JD+ is formulated to support flowering and fruit set.",
+  "cropKeys": [],
+  "composition": "Concentrated blend of natural extracts and plant growth stimulants. The catalogue refers to the back label for ingredient details.",
+  "benefits": [
+    "Supports uniform flowering and fruit set.",
+    "Supports nutrient transport during reproductive growth."
+  ],
+  "method": "Apply with standard foliar spray equipment or use for dipping as directed. The catalogue supplies a foliar-spray dose.",
+  "dosage": "Foliar spray: mix 5 mL in 50 L of water.",
+  "sizes": "5 mL and 100 mL",
+  "cataloguePage": 7,
+  "photo": "/assets/product-photos/jd-plus.webp",
+  "showInCropSolutions": false
+}

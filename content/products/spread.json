@@ -1,0 +1,22 @@
+{
+  "name": "SPREAD",
+  "aliases": [
+    "Spread Max"
+  ],
+  "category": "Other agricultural products",
+  "type": "Spreader-sticker adjuvant",
+  "tone": "blue",
+  "tagline": "Improved wetting and adhesion for agricultural sprays.",
+  "description": "SPREAD, described as Spread Max in the catalogue, is a spreader-sticker activator for agricultural spray applications.",
+  "cropKeys": [],
+  "benefits": [
+    "Improves distribution, fluidity, wetting and adhesion of spray solutions.",
+    "Supports permeation into leaf membranes and reduces runoff."
+  ],
+  "method": "Used in spray mixtures with insecticides, fungicides or plant growth regulators as directed on the label.",
+  "dosage": "50–100 ml in a 200 L spray volume.",
+  "sizes": "500 ml, 1 L and 5 L",
+  "cataloguePage": 10,
+  "photo": "/assets/product-photos/spread.webp",
+  "showInCropSolutions": false
+}

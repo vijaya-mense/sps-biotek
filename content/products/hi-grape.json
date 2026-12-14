@@ -1,0 +1,25 @@
+{
+  "name": "HI-GRAPE",
+  "aliases": [
+    "Hi-Grape Special"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Grape development",
+  "tone": "gold",
+  "tagline": "Supports grape development and fruit retention.",
+  "description": "HI-GRAPE Special is listed for grape metabolism, fruit retention and grape quality.",
+  "cropKeys": [
+    "grapes"
+  ],
+  "crops": "Grapes",
+  "benefits": [
+    "Supports fruit retention and quality.",
+    "Helps improve size, colour, sugar content, weight and taste."
+  ],
+  "method": "Foliar spray or drip application.",
+  "dosage": "Foliar spray: mix 1–2 mL per litre of water, depending on growth stage. Drip: 5 L per acre, as stated in the Marathi catalogue directions.",
+  "sizes": "100 mL, 250 mL, 500 mL and 1 L",
+  "cataloguePage": 6,
+  "photo": "/assets/product-photos/hi-grape.webp",
+  "showInCropSolutions": true
+}

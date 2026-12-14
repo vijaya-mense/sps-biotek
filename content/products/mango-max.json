@@ -1,0 +1,26 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "Mango Max",
+  "type": "Chelated manganese",
+  "tone": "rose",
+  "tagline": "Manganese nutrition for photosynthesis and respiration.",
+  "description": "Mango Max supplies water-soluble chelated manganese for crops, fruits and flowers.",
+  "composition": "Chelated manganese 12%, 100% water-soluble. The pack identifies an EDTA chelate.",
+  "benefits": [
+    "Supplies manganese for photosynthesis and respiration.",
+    "Supports nitrogen assimilation."
+  ],
+  "symptoms": "Yellowing between green veins on young leaves, sunken spots in discoloured tissue and reduced or stunted plant growth.",
+  "cataloguePage": 8,
+  "photo": "/assets/product-photos/mango-max.webp",
+  "showInCropSolutions": true
+}

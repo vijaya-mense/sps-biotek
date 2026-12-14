@@ -1,0 +1,27 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "BORO MAX",
+  "type": "Boron micronutrient",
+  "tone": "green",
+  "tagline": "Boron nutrition for cell walls and reproductive development.",
+  "description": "BORO MAX provides boron for crops, fruits and flowers.",
+  "composition": "Boron 20%.",
+  "benefits": [
+    "Supports cell wall strength and development.",
+    "Supports sugar transport, hormone development and reproductive growth.",
+    "Plays a role in nitrogen fixation."
+  ],
+  "symptoms": "Impaired vegetative and reproductive growth, inhibited cell expansion, meristem death and reduced fertility.",
+  "cataloguePage": 5,
+  "photo": "/assets/product-photos/boro-max.webp",
+  "showInCropSolutions": true
+}

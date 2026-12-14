@@ -1,0 +1,34 @@
+{
+  "name": "HI-VEG",
+  "aliases": [
+    "Hi-Veg Special"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Crop establishment & growth",
+  "tone": "green",
+  "tagline": "Supports seed, sapling and graft establishment.",
+  "description": "HI-VEG Special supports the early growth of seeds, saplings and grafts. The catalogue lists fruit crops, sugarcane and vegetables among its uses.",
+  "cropKeys": [
+    "grapes",
+    "pomegranate",
+    "mango",
+    "sugarcane",
+    "vegetables",
+    "bell-pepper",
+    "onion",
+    "tomato",
+    "cabbage",
+    "cauliflower"
+  ],
+  "crops": "Grapes, pomegranate, mango, sugarcane and vegetables, including bell peppers, onion, tomato, cabbage and cauliflower",
+  "benefits": [
+    "Supports germination, sapling growth and graft establishment.",
+    "Supports flowering, fruit size, colour and crop quality."
+  ],
+  "method": "Foliar spray or drip application.",
+  "dosage": "Foliar spray: 1–2 mL per litre of water. Drip: 5 L per acre, as stated in the Marathi catalogue directions.",
+  "sizes": "500 mL, 1 L and 5 L",
+  "cataloguePage": 7,
+  "photo": "/assets/product-photos/hi-veg.webp",
+  "showInCropSolutions": true
+}

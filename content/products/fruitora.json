@@ -1,0 +1,24 @@
+{
+  "name": "FRUITORA",
+  "category": "Crop-specific & plant growth",
+  "type": "Seaweed-based biostimulant",
+  "tone": "blue",
+  "tagline": "Support berry development and fruit quality.",
+  "poster": [
+    "grape-programme.webp",
+    "View the grape programme poster"
+  ],
+  "composition": "Seaweed based, as stated on the product label.",
+  "description": "FRUITORA is a seaweed-based plant biostimulant. The SPS Biotek grape programme highlights its role in berry size, uniform fruit development and overall vine health.",
+  "cropKeys": [
+    "grapes"
+  ],
+  "crops": "Grapes in the company’s grape programme",
+  "benefits": [
+    "Supports berry size and uniform development.",
+    "Supports fruit quality and shelf life.",
+    "Supports nutrient uptake, root growth and plant resilience."
+  ],
+  "photo": "/assets/product-photos/fruitora.webp",
+  "showInCropSolutions": false
+}

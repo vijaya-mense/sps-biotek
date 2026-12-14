@@ -1,0 +1,26 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "0.5–1.0 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "Cop Max",
+  "type": "Chelated copper",
+  "tone": "peach",
+  "tagline": "Copper nutrition for plant enzymes and respiration.",
+  "description": "Cop Max supplies water-soluble chelated copper for crops, fruits and flowers.",
+  "composition": "Chelated copper 12%, 100% water-soluble. The pack identifies an EDTA chelate.",
+  "benefits": [
+    "Activates enzymes involved in lignin synthesis.",
+    "Supports respiration and the metabolism of carbohydrates and proteins."
+  ],
+  "symptoms": "Poor growth, downward-bending petioles, light green leaves and dry leaf tips.",
+  "cataloguePage": 8,
+  "photo": "/assets/product-photos/cop-max.webp",
+  "showInCropSolutions": true
+}

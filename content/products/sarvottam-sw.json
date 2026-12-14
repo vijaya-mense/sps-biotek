@@ -1,0 +1,29 @@
+{
+  "name": "Sarvottam-SW",
+  "category": "Other agricultural products",
+  "type": "Seaweed-derived organic liquid",
+  "tone": "peach",
+  "tagline": "Seaweed-derived support for roots, shoots and fruit quality.",
+  "description": "Sarvottam-SW is an organic liquid derived from seaweed. The catalogue describes its use to support produce yield and quality across a range of crops.",
+  "cropKeys": [
+    "all-crops",
+    "pulses",
+    "oilseeds",
+    "cotton",
+    "fruits",
+    "vegetables",
+    "flowers"
+  ],
+  "crops": "Pulses, oilseeds, cotton, fruits, vegetables, flowers and other crops.",
+  "composition": "Liquid organic product derived from seaweed.",
+  "benefits": [
+    "Supports root and shoot growth and stress resistance.",
+    "Supports yield, fruit size, weight, colour and quality."
+  ],
+  "method": "Foliar spray or drip irrigation. For foliar use the catalogue directs morning or evening application and thorough coverage.",
+  "dosage": "Foliar spray: 1–2 ml per litre of water. Drip: 500 ml to 1 L per acre in sufficient water.",
+  "sizes": "500 ml and 1 L",
+  "cataloguePage": 11,
+  "photo": "/assets/product-photos/sarvottam-sw.webp",
+  "showInCropSolutions": true
+}

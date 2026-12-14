@@ -1,0 +1,25 @@
+{
+  "name": "SPS NATARAJAN",
+  "aliases": [
+    "NATARAJAN"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Soil & root biostimulant",
+  "tone": "lavender",
+  "tagline": "Supports germination and root development.",
+  "description": "SPS NATARAJAN is a biostimulant for root establishment and vegetative growth. The catalogue describes it as a soil conditioner.",
+  "cropKeys": [
+    "all-crops"
+  ],
+  "crops": "All crops, as listed in the catalogue",
+  "benefits": [
+    "Supports germination, shoot growth and root development.",
+    "Supports nutrient uptake and activity of beneficial microorganisms in the root zone.",
+    "Supports stress resistance, yield and crop quality."
+  ],
+  "dosage": "3 L per acre.",
+  "sizes": "3 L",
+  "cataloguePage": 10,
+  "photo": "/assets/product-photos/natarajan.webp",
+  "showInCropSolutions": true
+}

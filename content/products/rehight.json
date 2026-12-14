@@ -1,0 +1,29 @@
+{
+  "name": "REHIGHT",
+  "category": "Crop-specific & plant growth",
+  "type": "Plant biostimulant",
+  "tone": "gold",
+  "tagline": "Stronger rachis. Better bunch architecture.",
+  "poster": [
+    "rehight-poster.webp",
+    "View the REHIGHT product poster"
+  ],
+  "description": "REHIGHT is an advanced plant biostimulant developed to support grape growth, bunch development and rachis elongation. It promotes cell division and cell elongation during early development, supporting healthy and uniform growth.",
+  "cropKeys": [
+    "grapes"
+  ],
+  "crops": "Grapes",
+  "benefits": [
+    "Promotes rachis and shoulder elongation.",
+    "Improves spacing between grape berries.",
+    "Supports attractive bunch size and shape.",
+    "Promotes healthy shoot and canopy development.",
+    "Supports cell wall strength.",
+    "Enhances uniform bunch development.",
+    "Supports the effectiveness of GA₃ when used appropriately.",
+    "Helps improve grape quality and market value."
+  ],
+  "dosage": "1 ml per litre of water. Follow the product label instructions for timing and application.",
+  "photo": "/assets/product-photos/rehight.webp",
+  "showInCropSolutions": false
+}

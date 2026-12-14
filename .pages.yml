@@ -1,0 +1,147 @@
+media:
+  - name: product-photos
+    label: Product photos
+    input: dist/assets/product-photos
+    output: /assets/product-photos
+    extensions: [jpg, jpeg, png, webp]
+    maxsize: 2MB
+    rename: random
+
+content:
+  - name: products
+    label: Products
+    type: collection
+    path: content/products
+    format: json
+    filename:
+      template: '{primary}.json'
+      field: false
+    subfolders: false
+    operations:
+      rename: false
+      delete: false
+    create:
+      label: Add a product
+    view:
+      primary: name
+      fields: [photo, name, category]
+    fields:
+      - name: name
+        label: Product name
+        type: string
+        required: true
+      - name: photo
+        label: Product photo
+        type: image
+        required: true
+        description: Use an actual SPS Biotek packaging photo. A tightly cropped image with a transparent background works best.
+        options:
+          media: product-photos
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: [Micronutrients, Crop-specific & plant growth, Other agricultural products]
+      - name: type
+        label: Product type
+        type: string
+        required: true
+        description: Enter the product type shown on the approved label or catalogue.
+      - name: tagline
+        label: Short summary
+        type: string
+        required: true
+        description: Enter one short sentence for the product card.
+      - name: description
+        label: Product description
+        type: text
+        required: true
+      - name: cropKeys
+        label: Crop filters
+        type: select
+        description: Select the crops listed on the approved label or catalogue.
+        options:
+          multiple: true
+          values:
+            - {name: all-crops, label: All crops (as directed)}
+            - {name: grapes, label: Grapes}
+            - {name: sugarcane, label: Sugarcane}
+            - {name: pomegranate, label: Pomegranate}
+            - {name: fruits, label: Fruits}
+            - {name: vegetables, label: Vegetables}
+            - {name: cotton, label: Cotton}
+            - {name: arecanut, label: Arecanut}
+            - {name: banana, label: Banana}
+            - {name: bell-pepper, label: Bell pepper}
+            - {name: cabbage, label: Cabbage}
+            - {name: cardamom, label: Cardamom}
+            - {name: cauliflower, label: Cauliflower}
+            - {name: chickpea, label: Chickpea}
+            - {name: chilli, label: Chilli}
+            - {name: citrus, label: Citrus}
+            - {name: coconut, label: Coconut}
+            - {name: coffee, label: Coffee}
+            - {name: flowers, label: Flowers}
+            - {name: groundnut, label: Groundnut}
+            - {name: maize, label: Maize}
+            - {name: mango, label: Mango}
+            - {name: oilseeds, label: Oilseeds}
+            - {name: onion, label: Onion}
+            - {name: paddy, label: Paddy}
+            - {name: papaya, label: Papaya}
+            - {name: pigeon-pea, label: Pigeon pea}
+            - {name: potato, label: Potato}
+            - {name: pulses, label: Pulses}
+            - {name: soybean, label: Soybean}
+            - {name: spices, label: Spices}
+            - {name: tea, label: Tea}
+            - {name: tomato, label: Tomato}
+      - name: showInCropSolutions
+        label: Show in Crop Solutions
+        type: boolean
+        default: true
+        description: With at least one crop selected above, include the product on the Crop Solutions page.
+      - name: crops
+        label: Crop guidance
+        type: text
+      - name: sizes
+        label: Pack sizes
+        type: string
+      - name: composition
+        label: Composition
+        type: text
+      - name: benefits
+        label: Benefits
+        type: string
+        list: true
+      - name: method
+        label: Application method
+        type: text
+      - name: dosage
+        label: Label dosage
+        type: text
+      - name: symptoms
+        label: Deficiency symptoms
+        type: text
+      - name: variants
+        label: Pack or formulation variants
+        type: string
+        list: true
+      - name: notes
+        label: Application notes
+        type: text
+      - name: aliases
+        label: Alternate names for search
+        type: string
+        list: true
+      - name: tone
+        label: Card colour
+        type: select
+        default: green
+        options:
+          values: [gold, green, blue, rose, peach, stone, lavender]
+
+settings:
+  content:
+    merge: true

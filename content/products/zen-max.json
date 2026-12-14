@@ -1,0 +1,26 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "Zen Max",
+  "type": "Chelated zinc",
+  "tone": "green",
+  "tagline": "Zinc nutrition for enzyme activity and plant growth.",
+  "description": "Zen Max supplies water-soluble chelated zinc, a constituent of plant enzymes and proteins.",
+  "composition": "Chelated zinc 12%, 100% water-soluble. The pack identifies an EDTA chelate.",
+  "benefits": [
+    "Supplies zinc for enzyme and protein functions.",
+    "Supports growth hormone production, auxin metabolism and internode elongation."
+  ],
+  "symptoms": "Necrotic spots on leaf margins or tips. Tissue between the veins yellows while the veins remain green.",
+  "cataloguePage": 8,
+  "photo": "/assets/product-photos/zen-max.webp",
+  "showInCropSolutions": true
+}

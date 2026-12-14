@@ -1,0 +1,23 @@
+{
+  "name": "SETMORE",
+  "category": "Crop-specific & plant growth",
+  "type": "Flowering & fruit set",
+  "tone": "green",
+  "tagline": "Support flowering and berry set.",
+  "poster": [
+    "grape-programme.webp",
+    "View the grape programme poster"
+  ],
+  "description": "SETMORE is intended for flowering and early fruit set in grapes. The SPS Biotek grape programme highlights its use around flower emergence and flower drop.",
+  "cropKeys": [
+    "grapes"
+  ],
+  "crops": "Grapes",
+  "benefits": [
+    "Promotes uniform flowering.",
+    "Helps reduce flower drop and supports fruit set.",
+    "Supports more uniform bunch development."
+  ],
+  "photo": "/assets/product-photos/setmore.webp",
+  "showInCropSolutions": false
+}

@@ -1,0 +1,23 @@
+{
+  "name": "DowniLexin",
+  "aliases": [
+    "DOMNILEXIN",
+    "SPS DowniLexin"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Crop care formulation",
+  "tone": "blue",
+  "tagline": "Crop care with leaflet-guided application.",
+  "description": "The catalogue lists this product as DowniLexin and directs growers to consult the product leaflet for application recommendations.",
+  "cropKeys": [],
+  "composition": "The catalogue lists a water-soluble phosphorus ingredient and herbal extract. The printed phosphorus ingredient name is incomplete.",
+  "benefits": [
+    "The catalogue describes it as non-toxic to plants when used according to the directions."
+  ],
+  "method": "Refer to the product leaflet for application directions.",
+  "dosage": "250 mL per 100 L of water.",
+  "sizes": "500 mL and 1 L",
+  "cataloguePage": 7,
+  "photo": "/assets/product-photos/domnilexin.webp",
+  "showInCropSolutions": false
+}

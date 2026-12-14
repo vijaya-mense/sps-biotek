@@ -1,0 +1,28 @@
+{
+  "name": "Vardaan Gold",
+  "category": "Other agricultural products",
+  "type": "Liquid micronutrient mixture",
+  "tone": "green",
+  "tagline": "Balanced micronutrients for flowering and fruit set.",
+  "description": "Vardaan Gold is a water-soluble liquid micronutrient mixture for agricultural crops. The Kannada catalogue entry highlights pigeon pea, cotton and chickpea.",
+  "cropKeys": [
+    "all-crops",
+    "pulses",
+    "pigeon-pea",
+    "cotton",
+    "chickpea"
+  ],
+  "crops": "Pigeon pea, cotton, chickpea and other agricultural crops.",
+  "composition": "Zinc, ferrous iron, manganese and boron.",
+  "benefits": [
+    "Provides a balanced supply of micronutrients.",
+    "Supports bud development, flowering and fruit set.",
+    "Helps reduce flower drop."
+  ],
+  "method": "Foliar spraying and drip irrigation.",
+  "dosage": "Foliar spray: dissolve 2–3 ml in 1 L of water. The catalogue separately lists 1.50–2.5 L per hectare.",
+  "sizes": "1 L and 5 L",
+  "cataloguePage": 9,
+  "photo": "/assets/product-photos/vardaan-gold.webp",
+  "showInCropSolutions": true
+}

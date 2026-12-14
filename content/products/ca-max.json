@@ -1,0 +1,26 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "Ca MAX",
+  "type": "Chelated calcium",
+  "tone": "gold",
+  "tagline": "Calcium nutrition for plant cell wall strength.",
+  "description": "Ca MAX supplies water-soluble chelated calcium for crops, fruits and flowers.",
+  "composition": "Chelated calcium 10%, 100% water-soluble. The pack identifies an EDTA chelate.",
+  "benefits": [
+    "Supports cell wall strength and stability through calcium pectate formation.",
+    "Helps bind plant cells together in leaves and fruit."
+  ],
+  "symptoms": "Stunted plant growth, necrotic leaves, curling margins on young leaves and eventual death of terminal buds and root tips.",
+  "cataloguePage": 5,
+  "photo": "/assets/product-photos/ca-max.webp",
+  "showInCropSolutions": true
+}

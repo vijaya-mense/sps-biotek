@@ -1,0 +1,23 @@
+{
+  "name": "STOCKTON",
+  "category": "Crop-specific & plant growth",
+  "type": "Bud & cane development",
+  "tone": "rose",
+  "tagline": "Supports grape bud differentiation and cane development.",
+  "description": "The catalogue describes STOCKTON for grapevine bud differentiation and cane development, with additional uses for flowering and fruit set in other crops.",
+  "cropKeys": [
+    "grapes"
+  ],
+  "crops": "Grapes. The catalogue also references other crops without naming them.",
+  "benefits": [
+    "Supports bud differentiation in grapes.",
+    "Supports uniform cane swelling, internodal spacing and cane maturity.",
+    "Supports flowering and fruit set and helps reduce premature flower and fruit drop."
+  ],
+  "method": "Foliar spray after sub-cane pruning. The catalogue lists three applications: at first leaf emergence, at third or fourth leaf emergence, and at sixth or seventh leaf emergence.",
+  "dosage": "2 mL per litre of water.",
+  "sizes": "500 mL and 1 L",
+  "cataloguePage": 11,
+  "photo": "/assets/product-photos/stockton.webp",
+  "showInCropSolutions": true
+}

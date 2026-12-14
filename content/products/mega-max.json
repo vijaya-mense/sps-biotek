@@ -1,0 +1,26 @@
+{
+  "category": "Micronutrients",
+  "cropKeys": [
+    "all-crops",
+    "fruits",
+    "flowers"
+  ],
+  "crops": "All crops, fruits and flowers",
+  "method": "Foliar spray.",
+  "dosage": "1–1.5 g per litre of water for foliar spray.",
+  "sizes": "500 g",
+  "name": "MEGA MAX",
+  "type": "Chelated magnesium",
+  "tone": "gold",
+  "tagline": "Magnesium for chlorophyll and photosynthesis.",
+  "description": "MEGA MAX supplies water-soluble chelated magnesium, a constituent of chlorophyll.",
+  "composition": "Chelated magnesium 6%, 100% water-soluble. The pack identifies an EDTA chelate.",
+  "benefits": [
+    "Supports photosynthesis as a building block of chlorophyll.",
+    "Helps regulate plant energy balance and activate enzymes needed for growth."
+  ],
+  "symptoms": "Older leaves lose chlorophyll and yellow between green veins. Premature fruit drop may occur.",
+  "cataloguePage": 5,
+  "photo": "/assets/product-photos/mega-max.webp",
+  "showInCropSolutions": true
+}

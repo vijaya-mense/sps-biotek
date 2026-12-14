@@ -1,0 +1,24 @@
+{
+  "name": "Black Gold",
+  "aliases": [
+    "Hi Root Black Gold"
+  ],
+  "category": "Other agricultural products",
+  "type": "Potassium humate fertilizer",
+  "tone": "gold",
+  "tagline": "Potassium humate for soil and root support.",
+  "description": "Black Gold is an organic potassium humate fertilizer for soil and drip application. The catalogue describes its use to support soil structure, root development and crop quality.",
+  "cropKeys": [],
+  "composition": "Potassium humate. The catalogue also identifies humic acid as the active agent.",
+  "benefits": [
+    "Supplies potassium to support crop growth and resilience.",
+    "Supports soil aggregation, reduces soil compaction and improves buffering capacity.",
+    "Supports root strength, crop quality and fruit sweetness."
+  ],
+  "method": "Soil application or drip irrigation.",
+  "dosage": "Soil application: 500 g per acre. Drip irrigation: 500 g per 200 L of water.",
+  "sizes": "500 g",
+  "cataloguePage": 9,
+  "photo": "/assets/product-photos/black-gold.webp",
+  "showInCropSolutions": false
+}

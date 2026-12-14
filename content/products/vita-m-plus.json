@@ -1,0 +1,31 @@
+{
+  "name": "VITA-M+",
+  "aliases": [
+    "VITA M PLUS",
+    "VITA-M Plus"
+  ],
+  "category": "Crop-specific & plant growth",
+  "type": "Drip & foliar application",
+  "tone": "gold",
+  "tagline": "Supports leaf development and photosynthesis.",
+  "description": "VITA-M+ is listed for drip and foliar application in sugarcane, pomegranate, grapes and vegetables.",
+  "cropKeys": [
+    "sugarcane",
+    "pomegranate",
+    "grapes",
+    "vegetables"
+  ],
+  "crops": "Sugarcane, pomegranate, grapes and vegetables",
+  "benefits": [
+    "Supports leaf size and length.",
+    "Supports photosynthesis and cell division.",
+    "Supports sugar recovery, fruit quality and productivity."
+  ],
+  "method": "Foliar spray or drip application.",
+  "dosage": "Foliar spray: 1–2 mL per litre of water. Drip: 5 L per acre, as stated in the Marathi catalogue directions.",
+  "sizes": "500 mL and 1 L",
+  "cataloguePage": 6,
+  "video": "https://www.instagram.com/spsbiotek/reel/DgcM2blSDYg/",
+  "photo": "/assets/product-photos/vita-m-plus.webp",
+  "showInCropSolutions": true
+}
